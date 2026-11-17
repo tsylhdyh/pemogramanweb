@@ -1,88 +1,64 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Katalog Produk & Portofolio - Poliban DigiCraft Studio</title>
+    <title>Profil Biodata Mahasiswa</title>
+    <link rel="stylesheet" href="style-biodata.css">
 </head>
+     
 <body>
-    <!-- Bagian Kepala Halaman (Header & Navigasi) -->
-     <header>
-        <h1>Poliban DigiCraft Studio</h1>
-        <p>Solusi Transformasi Bisnis Digital Anda di Banjarmasin</p>
-        <hr>
-     </header>
+
+    <h1 class="judul">BIODATA</h1>
+    <p class="subjudul-halaman">PERSONAL PROFILE</p>
+
+    <!-- Bagian Profil Utama -->
+    <div class="profil">
+        <h2 class="subjudul">Profil Utama</h2>
+
+        <p>
+            <span class="label">Nama:</span>
+            <strong>Tasyaul Hidayah</strong>
+        </p>
+        <p>
+            <span class="label">NIM:</span>
+            <strong> E030425074</strong>
+        </p>
+        <p>
+            <span class="label">Program Studi:</span>
+            <strong>D4 Bisnis Digital</strong>
+        </p>
+        <p>
+            <span class="label">Kelas:</span>
+            <strong>3E</strong>
+        </p>
+    </div>
+
+    <!-- Bagian Riwayat Pendidikan -->
+    <div class="pendidikan">
+        <h2 class="subjudul">Riwayat Pendidikan</h2>
+
+        <ol>
+            <li>MI Negeri 1 Paser</li>
+            <li>MTsN 1 Paser</li>
+            <li>SMAN 1 Tanah Grogot</li>
+            <li>Politeknik Negeri Banjarmasin</li>
+        </ol>
+    </div>
+
+    <!-- Bagian Hobi atau Minat -->
+    <div class="hobi">
+        <h2 class="subjudul">Hobi/Minat</h2>
+
+        <ul>
+            <li>Baca buku</li>
+            <li>Nonton film</li>
+            <li>Menulis cerita</li>
+            <li>Masak</li>
+        </ul>
+    </div>
+
 </body>
+
 </html>
-<nav>
-    <a href="tent.html">Tentang Founder</a>
-    <a href="produk.html">Katalog Jasa & Paket Harga</a>
-</nav>
-<hr>
-<section> 
-    <h2>Portofolio & Karya Unggulan Kami </h2>
-
-    <!--Menampilkan Gambar Mockup (Gunakan gambar yang ada di Folder komputer Anda)-->
-    <p> 
-        <br>
-        <em>Gambar 1: Desain Landing Page Responsif untuk UMKM Lokal</em>
-    </p>
-
-    <!--Menyematkan video Youtube Profil Agensi-->
-    <p>
-        <h3>Video Profil Bisnis Kami</h3>
-        <iframe width="560" height="315" 
-        src="https://www.youtube.com/embed/pP5gYltKGJE?si=9D7JQGItoQYo6g4Q" 
-        title="YouTube video player" frameborder="0" 
-        allow="accelerometer; autoplay; 
-        clipboard-write; encrypted-media; 
-        gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" 
-        allowfullscreen>
-        </iframe>
-    </p>
-</section>
-<hr> 
-<section>
-    <h2>Paket Layanan & Harga Jasa Kreatif</h2>
-    <p>Pilih paket layanan terbaik sesuai kebutuhan bisnis digital Anda</p>
-
-    <table border="1" cellpadding="8" cellspacing="0">
-        <thead>
-            <tr bgcolor="#008080">
-                <!-- Judul Tabel Menggunakan Colspan agar Memanjang di 4 kolom-->
-                <th colspan="4"><font color="white"> DAFTAR HARGA JASA AGENSI DIGITAL</font></th>
-            </tr>
-            <tr bgcolor="#F4F7F6">
-                <th>Kategori Layanan</th>
-                <th>Nama Paket</th>
-                <th>Fasilitas Utama</th>
-                <th>Estimasi Biaya</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <!--Kategori Web Menggabungkan 2 Baris Vertikal Menggunakan Rowspan-->
-                <td rowspan="2"><b>Desain & Web</b></td>
-                <td>Landing Page Silver</td>
-                <td>1 Halaman, Kontak Form, Integra Chat</td>
-                <td>Rp 1.500.000</td>
-            </tr>
-            <tr>
-                <td>Website Bisnis Gold</td>
-                <td>5 Halaman, SEO Dasar, Galeri Produk Dinamis</td>
-                <td>Rp 3.500.000</td>
-            </tr>
-            <tr>
-                <td rowspan="2"><b>Content Creator</b></td>
-                <td>Sosmed Bronze</td>
-                <td>12 Konten Feed, Copywriting Dasar</td>
-                <td>Rp 1.000.000/bulan</td>
-            </tr>
-            <tr> 
-                <td>Sosmed Premium</td>
-                <td>30 Konten Feed + Reels, Riset Hastag, Admin Sosmed</td>
-                <td>Rp 2.500.000/bulan</td>
-            </tr>
-        </tbody>
-    </table>
-</section>
