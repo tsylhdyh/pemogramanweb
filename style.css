@@ -1,11 +1,11 @@
 /* 1. CSS Variabel */
 :root {
-    --primary-color: #008080;
-    --primary-dark: #005A5A; 
+    --primary-color: #919ee3;
+    --primary-dark: #000c75; 
     --secondary-color:#1A252C;
     --accent-color: #FF9800;
-    --bg-light: #f4f4f6;
-    --white: #FFFFFF;
+    --bg-light: #dfdffe;
+    --white: #ffffff;
     --text-muted: #666666;
     --border-color: #E0E0E0;
     --shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.88);
@@ -70,7 +70,7 @@ nav a {
 
 
 nav a:hover, nav a.active {
-    background-color: rgb(49, 216, 163);
+    background-color: rgb(197, 207, 240);
     font-weight: bold;
 }
 
@@ -177,7 +177,7 @@ main {
     font-size: 0.75rem;
     font-weight: bold;
     text-transform: uppercase;
-    background-color: #E0F2f1;
+    background-color: #8db7fa;
     color: var(--primary-color);
     border-radius: 20px;
     margin-bottom: 12px;
@@ -393,7 +393,7 @@ footer {
 .contact-info-card h3 {
     font-size: 1.35rem;
     margin-bottom: 12px;
-    border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+    border-bottom: 2px solid  rgba(0, 0, 0, 0.2);
     padding-bottom: 8px;
 }
 
@@ -431,3 +431,52 @@ footer {
 } 
 
 /* Menghilangkan gap bawah iframe */
+
+/* Penataan Input Dinamis pada Halaman Kontak */
+.dynamic-input-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+    align-items: center;
+}
+
+.input-dynamic {
+    flex: 1;
+    padding: 10px 14px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    font-size: 0.95rem;
+}
+
+/* Tombol Tambah Link */
+.btn-tambah {
+    background-color: #e8f5e9;
+    color: #9cc4e9;
+    border: 1px dashed #a7a9e3;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.88rem;
+    font-weight: 600;
+    transition: var(--transition-fast);
+}
+
+.btn-tambah:hover {
+    background-color: #a2d0ed;
+}
+
+/* Tombol Hapus Baris */
+.btn-hapus {
+    background-color: #ffebee;
+    color: #c62828;
+    border: 1px solid #ef9a9a;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.btn-hapus:hover {
+    background-color: #ffcdd2;
+}
